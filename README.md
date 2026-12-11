@@ -86,12 +86,6 @@ Everything profiled for Redfin is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/redfin/](https://apis.io/graphqls/redfin/redfin-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -147,6 +141,13 @@ Postman and Open Collection request collections.
 - [Redfin Stingray API](https://apis.io/collections/redfin/open-redfin-stingray-api/)
 - [Redfin Data Center CSV Export Valuation API](https://apis.io/collections/redfin/open-redfin-valuation-api/)
 
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Redfin Market Tracker Api Certification Overlay](https://apis.io/overlays/redfin/redfin-market-tracker-api-certification-overlay/)
+- [Redfin Property Details Api Certification Overlay](https://apis.io/overlays/redfin/redfin-property-details-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -183,6 +184,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.redfin.com)
+- [Documentation](https://www.redfin.com/guides/buy)
 - [Support](https://support.redfin.com)
 - [Blog](https://www.redfin.com/news/)
 - [Terms of service](https://www.redfin.com/about/terms-of-use)
@@ -190,18 +192,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 54.5 |
+| Contract quality | 61.3 |
 | Contract governance | 23.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 39.5 |
+| Access clarity | 46.8 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 19.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,8 +226,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/redfin/](https://apis.io/providers/redfin/).
 
